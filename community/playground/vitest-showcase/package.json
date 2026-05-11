@@ -27,7 +27,7 @@
     "rwsdk-community": "workspace:*",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "react-server-dom-webpack": "19.2.4"
+    "react-server-dom-webpack": "19.2.6"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.26.0",
